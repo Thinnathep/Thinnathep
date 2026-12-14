@@ -140,22 +140,6 @@ A real-world food business + digital system.
 
 <td width="33%" valign="top">
 
-### 🏥 e-Ward
-
-Hospital assignment & handover system concept.
-
-* Shift management
-* Assignment
-* Handover
-* Calendar
-* Responsive UI
-
-`React` `TypeScript` `Supabase`
-
-</td>
-
-<td width="33%" valign="top">
-
 ### 🐈‍⬛ Kuro Neko Digital
 
 A personal digital-building direction.
